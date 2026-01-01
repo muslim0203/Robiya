@@ -1,0 +1,8 @@
+{
+  "name": "Robiya Diadema",
+  "description": "Premium ayollar soch aksessuarlari va diademalar do'koni. Shaxshiy AI stilist bilan mukammal obraz yarating.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
